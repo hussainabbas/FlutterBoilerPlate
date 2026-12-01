@@ -77,9 +77,9 @@
 
 # Test coverage directory
 **/coverage/
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
-config.bat
 node_modules
+
+# Local secrets and editor auto-run config
+.env
+.env.*
+.vscode/
